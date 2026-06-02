@@ -1,0 +1,10 @@
+<!doctype html>
+<html>
+  <body>
+    <script>
+      // Keycloak silent check-sso: relay the auth result from the hidden iframe
+      // back to the main app window.
+      parent.postMessage(location.href, location.origin);
+    </script>
+  </body>
+</html>
